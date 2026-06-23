@@ -1,0 +1,91 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--surface) 25%,
+    var(--surface-hover) 50%,
+    var(--surface) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.6s infinite;
+  border-radius: 6px;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--card-radius);
+  overflow: hidden;
+}
+
+.image {
+  height: 220px;
+  border-radius: 0;
+}
+
+.body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.badge {
+  width: 80px;
+  height: 22px;
+}
+
+.titleLine {
+  height: 16px;
+  width: 100%;
+}
+
+.titleLineShort {
+  height: 16px;
+  width: 70%;
+}
+
+.descLine {
+  height: 13px;
+  width: 100%;
+}
+
+.descLineShort {
+  height: 13px;
+  width: 85%;
+  margin-bottom: 6px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6px;
+}
+
+.price {
+  height: 22px;
+  width: 70px;
+}
+
+.btn {
+  height: 34px;
+  width: 110px;
+  border-radius: 8px;
+}
